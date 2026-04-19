@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Beauty | Tienda</title>
+  <style>
+    body {
+      font-family: Baguet Script, sans-serif;
+      margin: 0;
+      background: #f1f8f4;
+    }
+    header {
+      background: #2e7d32;
+      color: beige;
+      padding: 20px;
+      text-align: center;
+    }
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+    .producto {
+      background: white;
+      border-radius: 12px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .producto img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .precio {
+      color: #2e7d32;
+      font-weight: bold;
+      font-size: 18px;
+    }
+    button {
+      background: #4caf50;
+      border: none;
+      padding: 10px;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+      width: 100%;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <img src="img/LOGO.JPG" alt="Logo" style="width:120px;">	
+  <h1>BEAUTY</h1>
+  <p>Proteccion que nace de la naturaleza</p>
+</header>
+
+<section class="productos">
+
+  <div class="producto">
+    <img src="img/SHAMPOOECO.PNG">	 						
+    <h3>Shampoo Natural</h3>
+    <p>500 ml</p>
+    <p class="precio">$150 MXN</p>
+    <button>Agregar al carrito</button>
+  </div>
+
+  <div class="producto">
+    <img src="img/JABONCORPORALECO.PNG">
+    <h3>Jabón Corporal</h3>
+    <p>100 g</p>
+    <p class="precio">$50 MXN</p>
+    <button>Agregar al carrito</button>
+  </div>					
+
+  <div class="producto">
+    <img src="img/ACEITE.PNG">
+    <h3>Aceite de Almendras</h3>
+    <p>100 ml</p>
+    <p class="precio">$50 MXN</p>
+    <button>Agregar al carrito</button>
+  </div>
+
+  <div class="producto">
+    <img src="img/DESODORANTES.PNG">
+    <h3>Desodorante Natural</h3>
+    <p>50 g</p>
+    <p class="precio">$120 MXN</p>
+    <button>Agregar al carrito</button>
+  </div>
+
+  <div class="producto">
+    <img src="img/CREMA.PNG">
+    <h3>Crema de Coco</h3>
+    <p>75 g</p>
+    <p class="precio">$140 MXN</p>
+    <button>Agregar al carrito</button>
+  </div>
+
+</section>
+
+</body>
+</html>
